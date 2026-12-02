@@ -4,7 +4,7 @@ Rust 1.85 or newer.
 
 ```toml
 [dependencies]
-rumenx-sitemap = "0.1"
+rumenx-sitemap = "0.1.0-beta.1"
 ```
 
 The crate depends on `thiserror`, `chrono`, and `url`. It does not depend on Tokio, Axum, or a Laravel Rust crate.

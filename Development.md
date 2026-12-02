@@ -10,7 +10,7 @@ make audit
 
 CI runs on `master` and on pull requests to `master`. The workflow is `.github/workflows/ci.yml`.
 
-A GitHub Release publishes the crate. The tag is `v0.1.0-beta.1` or `0.1.0-beta.1`, and it must match `version` in `Cargo.toml`. Pushing a tag without publishing a Release does not publish to crates.io.
+A GitHub Release publishes the crate. The tag is `v0.1.0-beta.1` or `0.1.0-beta.1`, and it must match `version` in `Cargo.toml`. Pushing a tag without publishing a Release does not publish to crates.io. If that workflow does not start for a pre-release, run **Publish to crates.io** from the Actions tab and enter the existing tag.
 
 These pages are the wiki source. From the repository root:
 

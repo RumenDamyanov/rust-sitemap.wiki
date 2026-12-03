@@ -14,9 +14,22 @@
 - `changefreq` is `always`, `hourly`, `daily`, `weekly`, `monthly`, `yearly`, or `never`.
 - `priority` is omitted when it is `None`. `Some(0.0)` is written as `0.0`.
 
+A minimal document, after `add("https://example.com/", None, None, None)`, contains a `urlset` and one `loc`. Optional tags stay out until you set them.
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://example.com/</loc>
+  </url>
+</urlset>
+```
+
+`Some(0.0)` adds `<priority>0.0</priority>`. A `DateTime<Utc>` adds `<lastmod>` in RFC 3339, such as `2026-03-01T15:04:05Z`.
+
 ### Images
 
-`Image` needs `url`. `title` and `caption` are optional.
+`Image` needs `url`. `title` and `caption` are optional. The sample is on [Examples](Examples).
 
 ### Video
 

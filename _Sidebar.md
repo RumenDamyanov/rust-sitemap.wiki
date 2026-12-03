@@ -9,8 +9,14 @@
 ### 📄 Documents
 
 - 🧩 [Formats](Formats)
+- 📝 [Examples](Examples)
 - 🗂️ [Sitemap index](Sitemap-Index)
 - ✅ [Validation](Validation)
+
+### 🔌 Use it
+
+- 📤 [Serving](Serving)
+- 🦀 [Laravel Rust](Laravel-Rust)
 
 ### 🛠️ Project
 

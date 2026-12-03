@@ -25,4 +25,4 @@ Crate: [rumenx-sitemap](https://crates.io/crates/rumenx-sitemap)
 - Version 0.1 does not write RSS, ROR RDF, mobile sitemaps, or JSON sitemaps.
 - There is no framework adapter. The caller writes the response. [Serving](Serving) shows a file and an Axum route. [Laravel Rust](Laravel-Rust) shows a route in a Laravel Rust 0.1 application.
 
-The other sitemap packages are [php-sitemap](https://github.com/RumenDamyanov/php-sitemap), [npm-sitemap](https://github.com/RumenDamyanov/npm-sitemap), and [go-sitemap](https://github.com/RumenDamyanov/go-sitemap). The Rust feed crate is [rust-feed](https://github.com/RumenDamyanov/rust-feed). It has its own API.
+The other sitemap packages are [php-sitemap](https://github.com/RumenDamyanov/php-sitemap), [npm-sitemap](https://github.com/RumenDamyanov/npm-sitemap), and [go-sitemap](https://github.com/RumenDamyanov/go-sitemap). The other Rust crates are [rust-feed](https://github.com/RumenDamyanov/rust-feed), [rust-calendar](https://github.com/RumenDamyanov/rust-calendar), [rust-vcard](https://github.com/RumenDamyanov/rust-vcard), and [rust-seo](https://github.com/RumenDamyanov/rust-seo). Each has its own API.
